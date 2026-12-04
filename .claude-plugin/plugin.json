@@ -1,0 +1,23 @@
+{
+  "name": "seobyagents",
+  "version": "0.1.0",
+  "description": "SEO tools for AI agents: Search Console, keyword and SERP data, rank checks, AI visibility checks, listicle hunting and backlinks, priced per call in US dollars.",
+  "author": {
+    "name": "SeoByAgents",
+    "email": "support@seobyagents.com",
+    "url": "https://seobyagents.com"
+  },
+  "homepage": "https://seobyagents.com/docs",
+  "repository": "https://github.com/seobyagents/seobyagents",
+  "license": "MIT",
+  "keywords": [
+    "seo",
+    "mcp",
+    "search-console",
+    "keywords",
+    "ai-visibility",
+    "listicles",
+    "backlinks"
+  ],
+  "privacyPolicyUrl": "https://seobyagents.com/privacy"
+}

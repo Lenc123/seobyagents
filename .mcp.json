@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "seobyagents": {
+      "type": "http",
+      "url": "https://seobyagents.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${SEOBYAGENTS_API_KEY}"
+      }
+    }
+  }
+}

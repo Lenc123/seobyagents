@@ -1,0 +1,28 @@
+{
+  "name": "seobyagents",
+  "version": "0.1.0",
+  "description": "Connect Claude Code, Codex or Cursor to SeoByAgents: SEO data, Search Console, AI visibility checks and backlinks for AI agents, priced per call.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "seobyagents": "bin/seobyagents.js"
+  },
+  "files": [
+    "bin",
+    "lib",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "homepage": "https://seobyagents.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/seobyagents/seobyagents.git"
+  },
+  "keywords": ["seo", "mcp", "ai-agents", "claude-code", "codex", "cursor", "search-console", "cli"]
+}
