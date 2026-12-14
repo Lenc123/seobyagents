@@ -1,0 +1,19 @@
+{
+  "name": "seobyagents",
+  "version": "0.1.0",
+  "description": "Review Search Console, check AI recommendations and plan SEO work with visible per-call costs.",
+  "mcpServers": {
+    "seobyagents": {
+      "httpUrl": "https://seobyagents.com/mcp",
+      "headers": { "Authorization": "Bearer ${SEOBYAGENTS_API_KEY}" }
+    }
+  },
+  "settings": [
+    {
+      "name": "SeoByAgents API key",
+      "description": "Your SeoByAgents key from account setup. Enter it here, never in chat.",
+      "envVar": "SEOBYAGENTS_API_KEY",
+      "sensitive": true
+    }
+  ]
+}

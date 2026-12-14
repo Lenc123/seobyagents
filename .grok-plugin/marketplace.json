@@ -1,0 +1,16 @@
+{
+  "name": "seobyagents",
+  "description": "SeoByAgents SEO and AI visibility workflows",
+  "owner": { "name": "SeoByAgents" },
+  "plugins": [
+    {
+      "name": "seobyagents",
+      "source": "./",
+      "description": "Search Console, AI visibility and SEO workflows with visible per-call costs.",
+      "category": "marketing",
+      "homepage": "https://seobyagents.com",
+      "keywords": ["seo", "aeo", "search-console", "ai-visibility"],
+      "domains": ["seobyagents.com"]
+    }
+  ]
+}

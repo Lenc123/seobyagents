@@ -119,6 +119,8 @@ test('--no-claude skips claude even when it is installed', async () => {
     await main(['init', '--key', KEY, '--no-claude'], t.io);
 
     assert.equal(t.runs.length, 0);
+    assert.ok(t.out.some((line) => line.includes('Skipped automatic Claude Code setup')));
+    assert.ok(!t.out.some((line) => line.includes('not installed')));
 });
 
 test('init without --key makes a key once and reuses the saved one after', async () => {
@@ -182,4 +184,17 @@ test('an unreachable server keeps the key and exits 1', async () => {
     assert.equal(code, 1);
     assert.equal(readFileSync(keyPath(t.home), 'utf8').trim(), KEY);
     assert.ok(t.err.some((line) => line.includes('ECONNREFUSED')));
+});
+
+test('account checks receive an abort signal and a timeout preserves the saved key', async () => {
+    const t = fakeIo();
+    t.io.fetch = async (_url, init) => {
+        assert.ok(init.signal instanceof AbortSignal);
+        throw new DOMException('The operation timed out', 'TimeoutError');
+    };
+
+    assert.equal(await main(['init', '--key', KEY, '--no-claude'], t.io), 1);
+    assert.equal(readFileSync(keyPath(t.home), 'utf8').trim(), KEY);
+    assert.ok(t.err.some((line) => line.includes('timed out')));
+    assert.equal(await main(['whoami'], t.io), 1);
 });

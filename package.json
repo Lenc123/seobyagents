@@ -17,12 +17,16 @@
     "node": ">=18"
   },
   "scripts": {
-    "test": "node --test"
+    "test": "node --test",
+    "check:release": "node scripts/check-release.js",
+    "check:live": "node scripts/check-live.js",
+    "build:plugins": "python3 scripts/build-plugins.py",
+    "prepublishOnly": "npm test && npm run check:release"
   },
   "homepage": "https://seobyagents.com",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/seobyagents/seobyagents.git"
+    "url": "git+https://github.com/SeoByAgents/seobyagents.git"
   },
   "keywords": ["seo", "mcp", "ai-agents", "claude-code", "codex", "cursor", "search-console", "cli"]
 }

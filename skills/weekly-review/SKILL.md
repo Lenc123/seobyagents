@@ -28,7 +28,11 @@ description: A short weekly report for one project: Search Console changes, rank
 3. Call `gsc_insights` with `days: 7` for what rose and fell on Google.
 4. Call `tracking_get` to see what is tracked, then `rank_history` for the tracked keywords.
 5. Call `ai_visibility_report` for the AI answer trend.
-6. If the project hunts lists or buys links, call `listicles_list` and `backlinks_placements`.
+6. If the project hunts lists, call `listicles_list`. If it buys links and the
+   connected surface exposes `backlinks_placements`, call that tool too.
+   Directory connectors may omit it; say placement data is unavailable through
+   this connection and continue with the other sections. Do not treat missing
+   access as zero placements.
 7. Write the report: three numbers that moved, three actions for this week with their cost, and the money spent.
 
 ## Rules

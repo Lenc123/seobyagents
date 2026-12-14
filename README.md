@@ -1,4 +1,7 @@
-# SeoByAgents client
+# SeoByAgents — SEO workflows for your agent
+
+Find why AI assistants leave your site out, understand which Google pages need
+attention, and plan your next SEO steps with the cost visible before you run them.
 
 SeoByAgents gives AI agents SEO tools over MCP and REST: Google Search Console, keyword and SERP data, rank checks, AI visibility checks, listicle hunting and backlinks. Each paid call is charged in US dollars from a prepaid wallet, and every reply says what it cost and what is left.
 
@@ -7,10 +10,26 @@ This repository holds what runs on your side:
 - `seobyagents`, a small command-line tool that makes a key and connects your agent.
 - A Claude Code plugin with the MCP server and seven skills.
 - `server.json` for the MCP registry.
+- Cursor and Grok plugin manifests, a Gemini CLI extension and a portable skill.
+- OAuth directory packages for Claude and ChatGPT, built from shared skills.
 
 The server itself is not in this repository.
 
 ## Quick start
+
+From a source checkout:
+
+```sh
+git clone https://github.com/SeoByAgents/seobyagents.git
+cd seobyagents
+node bin/seobyagents.js init
+```
+
+No dependency installation is needed. Use `node bin/seobyagents.js whoami` to
+check your account from the checkout. The `npx` commands in this guide require
+the package to be published to npm; see [launch readiness](https://github.com/SeoByAgents/seobyagents/blob/main/docs/launch-readiness.md).
+
+Once the npm package is published:
 
 ```sh
 npx seobyagents init
@@ -36,6 +55,8 @@ Options:
 - `SEOBYAGENTS_URL=https://...` points the tool at another server, for testing.
 
 The tool has no dependencies and needs Node 18 or newer.
+Account checks time out after 15 seconds. If the service is unreachable, your key
+stays saved; retry with `npx seobyagents whoami`.
 
 ## Connect by hand
 
@@ -73,12 +94,25 @@ The Claude app and ChatGPT connect without a key: add `https://seobyagents.com/m
 
 ## Claude Code plugin
 
+Run `npx seobyagents init --no-claude` first if you do not already have a saved key.
+In macOS or Linux, start Claude Code from a terminal with the saved key exported:
+
+```sh
+export SEOBYAGENTS_API_KEY="$(cat "$HOME/.config/seobyagents/key")"
+claude
+```
+
+Then run these commands inside Claude Code:
+
 ```sh
 /plugin marketplace add seobyagents/seobyagents
 /plugin install seobyagents@seobyagents
 ```
 
-The plugin reads your key from the `SEOBYAGENTS_API_KEY` environment variable. It adds these skills:
+The plugin reads your key from the `SEOBYAGENTS_API_KEY` environment variable;
+it does not read the CLI's key file automatically. If Claude Code is already
+running, restart it from the terminal where you exported the variable. Keep the
+key private and out of committed configuration files. The plugin adds these skills:
 
 | Skill | What it does | Expected spend |
 | --- | --- | --- |
@@ -92,13 +126,32 @@ The plugin reads your key from the `SEOBYAGENTS_API_KEY` environment variable. I
 
 Every skill states its expected spend and when the agent must stop and ask you.
 
+## More agent clients
+
+See the [agent installation guide](https://github.com/SeoByAgents/seobyagents/blob/main/docs/agents.md)
+for Cursor, Grok Build, Gemini CLI, Codex and the portable skill. These are
+source integrations; marketplace approval and publication are separate steps.
+
+Preview the portable skill from a checkout with `npx skills add . --list`.
+Browse the seven specialized workflows with `npx skills add ./skills --list`.
+
 ## Development
 
 ```sh
 npm test
+npm run check:release
+npm run check:live
+npm run build:plugins
 ```
 
-The tests use `node:test` and never reach the network. `tools.json` is the tool list exported from the server (`php artisan sba:export-tools --url=https://seobyagents.com`); a test checks that every tool a skill names is in it. Export it again when tools change.
+The tests use `node:test` and never reach the network. `check:release` checks
+versions and integration paths. `check:live` checks public MCP/OAuth discovery;
+it executes no account or paid tools. `build:plugins` requires Python 3 and
+creates credential-free directory ZIPs in `dist/`.
+
+`tools.json` is the tool list exported from the server (`php artisan sba:export-tools --url=https://seobyagents.com`); a test checks that every tool a skill names is in it. Export it again when tools change.
+
+Maintainers: see the [release guide](https://github.com/SeoByAgents/seobyagents/blob/main/docs/releasing.md).
 
 ## Privacy and support
 

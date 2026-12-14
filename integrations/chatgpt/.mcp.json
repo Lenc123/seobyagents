@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "seobyagents": {
+      "type": "http",
+      "url": "https://seobyagents.com/mcp/chatgpt",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://seobyagents.com/oauth/authorize",
+            "tokenUrl": "https://seobyagents.com/oauth/token",
+            "registrationUrl": "https://seobyagents.com/oauth/register",
+            "client": { "mode": "dcr" },
+            "baseScopes": ["sba:use"]
+          }
+        }
+      }
+    }
+  }
+}

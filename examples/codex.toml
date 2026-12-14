@@ -1,0 +1,4 @@
+# Merge into ~/.codex/config.toml. Export the key in the shell that starts Codex.
+[mcp_servers.seobyagents]
+url = "https://seobyagents.com/mcp"
+bearer_token_env_var = "SEOBYAGENTS_API_KEY"

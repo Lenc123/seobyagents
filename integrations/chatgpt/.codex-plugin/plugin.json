@@ -1,0 +1,39 @@
+{
+  "name": "seobyagents",
+  "version": "0.1.0",
+  "description": "Review Search Console, check AI recommendations and plan SEO work with visible per-call costs.",
+  "author": {
+    "name": "SeoByAgents",
+    "email": "support@seobyagents.com",
+    "url": "https://seobyagents.com"
+  },
+  "homepage": "https://seobyagents.com/docs",
+  "repository": "https://github.com/SeoByAgents/seobyagents",
+  "license": "MIT",
+  "keywords": [
+    "seo",
+    "aeo",
+    "search-console",
+    "ai-visibility"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "onboardingSkill": "./skills/seo-setup/SKILL.md",
+  "interface": {
+    "displayName": "SeoByAgents",
+    "shortDescription": "Search Console and AI visibility for your website",
+    "longDescription": "Review Google search performance, check whether AI assistants name your brand, research content opportunities and draft listicle pitches. Paid data calls show their cost. An activated SeoByAgents account is currently required for account tools; Google Search Console access requires a separate Google authorization.",
+    "developerName": "SeoByAgents",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://seobyagents.com",
+    "privacyPolicyURL": "https://seobyagents.com/privacy",
+    "defaultPrompt": [
+      "Use SeoByAgents to explain which Google search pages lost clicks.",
+      "Use SeoByAgents to propose an AI visibility audit and show the cost before running it."
+    ]
+  }
+}
