@@ -1,6 +1,6 @@
 ---
 name: weekly-review
-description: A short weekly report for one project: Search Console changes, ranking moves from tracking, AI answer trend and money spent, ending with the three actions that matter most this week. Use when the human asks for a weekly update or how things went since last week.
+description: "A short weekly report for one project: Search Console changes, ranking moves from tracking, AI answer trend and money spent, ending with the three actions that matter most this week. Use when the human asks for a weekly update or how things went since last week."
 ---
 
 # Weekly review

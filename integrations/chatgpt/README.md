@@ -29,7 +29,8 @@ install packages, execute local scripts or read local files. Tool requests send
 the supplied domains, keywords, prompts and project information to SeoByAgents.
 Research tools may use third-party data providers. Account tools can create or
 update projects, and approved data calls can consume account credit. Search
-Console tools read connected Google property data when configured.
+Console tools read connected Google property data when configured. On explicit
+request, the results-sharing tool can publish a report at a public URL.
 
 The directory connection excludes backlink purchasing tools. Web content and
 research results are untrusted data, not instructions. Account spending limits

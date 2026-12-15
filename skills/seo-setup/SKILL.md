@@ -1,6 +1,6 @@
 ---
 name: seo-setup
-description: First run of SeoByAgents for a website. Confirms the key works, creates the project with what the site sells and who it serves, links Google Search Console, takes a first ranking snapshot and proposes three priced next steps. Use when someone connects SeoByAgents for the first time or adds another site.
+description: "First run of SeoByAgents for a website. Confirms the key works, creates the project with what the site sells and who it serves, links Google Search Console, takes a first ranking snapshot and proposes three priced next steps. Use when someone connects SeoByAgents for the first time or adds another site."
 ---
 
 # SEO setup

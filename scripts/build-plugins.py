@@ -24,6 +24,7 @@ for surface, manifests in MANIFESTS.items():
     files += [(ROOT / 'LICENSE', 'LICENSE')]
     files += [(source / 'README.md', 'README.md')]
     if surface == 'claude':
+        files += [(source / '.claude-plugin' / 'icon.png', '.claude-plugin/icon.png')]
         # Claude's directory installs a GitHub folder, so keep its contents
         # self-contained as well as building the downloadable archive.
         for path, target in files:

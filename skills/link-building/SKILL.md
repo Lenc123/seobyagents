@@ -1,6 +1,6 @@
 ---
 name: link-building
-description: Plans backlinks for one project: compares its link profile with competitors, suggests target pages, and, only with the human's explicit yes to an exact dollar amount, buys backlink credits and turns link placement on. Use when the human asks for backlinks or wants to grow domain authority.
+description: "Plans backlinks for one project: compares its link profile with competitors, suggests target pages, and, only with the human's explicit yes to an exact dollar amount, buys backlink credits and turns link placement on. Use when the human asks for backlinks or wants to grow domain authority."
 ---
 
 # Link building

@@ -1,6 +1,6 @@
 ---
 name: search-console
-description: Answers questions from the site's own Google Search Console data: what moved, which pages are close to page one, which queries lost clicks and whether a URL is indexed. Use when the human asks how their site is doing on Google, or before buying any keyword data.
+description: "Answers questions from the site's own Google Search Console data: what moved, which pages are close to page one, which queries lost clicks and whether a URL is indexed. Use when the human asks how their site is doing on Google, or before buying any keyword data."
 ---
 
 # Search Console

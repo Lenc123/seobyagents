@@ -1,6 +1,6 @@
 ---
 name: ai-visibility-audit
-description: Checks whether ChatGPT, Perplexity, Gemini and Claude name the brand when buyers ask for recommendations, explains why it is left out and gives a fix plan. Use when the human asks whether AI assistants recommend them or how to show up in AI answers.
+description: "Checks whether ChatGPT, Perplexity, Gemini and Claude name the brand when buyers ask for recommendations, explains why it is left out and gives a fix plan. Use when the human asks whether AI assistants recommend them or how to show up in AI answers."
 ---
 
 # AI visibility audit

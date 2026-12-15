@@ -1,6 +1,6 @@
 ---
 name: listicle-hunt
-description: Finds the "best X" articles that Google ranks and AI assistants quote for the human's category, scores which are worth pursuing, reads the best ones for author contacts and drafts short pitches. Use when the human wants to get onto list articles or asks how competitors got there.
+description: "Finds the \"best X\" articles that Google ranks and AI assistants quote for the human's category, scores which are worth pursuing, reads the best ones for author contacts and drafts short pitches. Use when the human wants to get onto list articles or asks how competitors got there."
 ---
 
 # Listicle hunt

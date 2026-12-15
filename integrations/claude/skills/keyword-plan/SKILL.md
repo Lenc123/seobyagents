@@ -1,6 +1,6 @@
 ---
 name: keyword-plan
-description: Builds a keyword plan for one project: starts from what the site already gets impressions for, adds new ideas from a few seed terms, checks who ranks for the best ones and ends with a short list of pages to write or improve. Use when the human asks what to write about or which keywords to target.
+description: "Builds a keyword plan for one project: starts from what the site already gets impressions for, adds new ideas from a few seed terms, checks who ranks for the best ones and ends with a short list of pages to write or improve. Use when the human asks what to write about or which keywords to target."
 ---
 
 # Keyword plan
