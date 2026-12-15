@@ -155,6 +155,8 @@ Maintainers: see the [release guide](https://github.com/SeoByAgents/seobyagents/
 
 ## Privacy and support
 
+Official MCP Registry: [com.seobyagents/seobyagents](https://registry.modelcontextprotocol.io/v0.1/servers/com.seobyagents%2Fseobyagents/versions/latest) (remote server, version 0.1.0).
+
 Privacy policy: https://seobyagents.com/privacy. Questions: info@seobyagents.com.
 
 ## License

@@ -55,11 +55,9 @@ before publishing. Do not republish a version already on npm.
 
 ## Official MCP Registry
 
-The manifest retains `com.seobyagents/seobyagents`. That namespace needs domain
-control verification; GitHub authentication alone does not grant it.
-Use the official publisher's current DNS or HTTPS verification procedure, then
-validate and publish `server.json`. Obtain the exact challenge from the
-publisher; do not invent a TXT record or commit a signing private key.
+`com.seobyagents/seobyagents@0.1.0` was published on 15 December 2026 after DNS ownership verification. The [public registry entry](https://registry.modelcontextprotocol.io/v0.1/servers/com.seobyagents%2Fseobyagents/versions/latest) is active. This remote-server entry does not depend on npm publication.
+
+Future updates require the domain publishing key; GitHub authentication alone does not grant this namespace. Keep private keys outside the repository. Validate the new manifest with the official publisher, publish a new version, and read it back from the registry before recording success.
 
 Reference: [official registry authentication and CLI](https://github.com/modelcontextprotocol/registry/blob/main/docs/reference/cli/commands.md).
 
