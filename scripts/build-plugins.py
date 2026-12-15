@@ -22,6 +22,15 @@ for surface, manifests in MANIFESTS.items():
     files = [(source / name, name) for name in manifests]
     files += [(ROOT / 'skills' / name / 'SKILL.md', f'skills/{name}/SKILL.md') for name in SKILLS]
     files += [(ROOT / 'LICENSE', 'LICENSE')]
+    files += [(source / 'README.md', 'README.md')]
+    if surface == 'claude':
+        # Claude's directory installs a GitHub folder, so keep its contents
+        # self-contained as well as building the downloadable archive.
+        for path, target in files:
+            destination = source / target
+            if path != destination:
+                destination.parent.mkdir(parents=True, exist_ok=True)
+                destination.write_bytes(path.read_bytes())
     archive = DIST / f'seobyagents-{surface}-{VERSION}.zip'
     with ZipFile(archive, 'w', ZIP_DEFLATED) as out:
         for path, target in files:
@@ -37,4 +46,5 @@ for surface, manifests in MANIFESTS.items():
     with ZipFile(archive) as check:
         assert check.testzip() is None
         assert 'skills/link-building/SKILL.md' not in check.namelist()
+        assert 'README.md' in check.namelist()
     print(f'{archive.relative_to(ROOT)}: {len(files)} files, six skills; no buying skill')

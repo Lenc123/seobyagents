@@ -38,4 +38,13 @@ assert.equal(chatgpt.headers, undefined);
 assert.equal(chatgpt.extensions['com.openai'].auth.type, 'oauth');
 assert.equal(chatgpt.extensions['com.openai'].auth.client.mode, 'dcr');
 assert.equal(read('integrations/claude/.mcp.json').mcpServers.seobyagents.url, 'https://seobyagents.com/mcp/claude');
+for (const [surface, manifestPath] of [['claude', '.claude-plugin/plugin.json'], ['chatgpt', '.codex-plugin/plugin.json']]) {
+    assert.equal(read(`integrations/${surface}/${manifestPath}`).author.email, 'info@seobyagents.com');
+    assert.ok(existsSync(resolve(root, `integrations/${surface}/README.md`)), `${surface}: missing directory README`);
+}
+for (const skill of ['seo-setup', 'search-console', 'keyword-plan', 'ai-visibility-audit', 'listicle-hunt', 'weekly-review']) {
+    assert.equal(readFileSync(resolve(root, `integrations/claude/skills/${skill}/SKILL.md`), 'utf8'),
+        readFileSync(resolve(root, `skills/${skill}/SKILL.md`), 'utf8'), 'Run npm run build:plugins to sync the Claude directory folder');
+}
+assert.ok(!existsSync(resolve(root, 'integrations/claude/skills/link-building')), 'The directory folder must exclude the buying workflow');
 console.log(`Release metadata and component paths valid for v${pkg.version}.`);

@@ -1,13 +1,17 @@
 # Release the client and integrations
 
-## First npm publication
+## npm publication status
+
+`seobyagents@0.1.0` was published on 15 December 2026. A fresh public download
+and isolated initialization passed. Do not republish this version.
+
+The original publication procedure, retained for release handover:
 
 1. Review and merge the client changes under the SeoByAgents repository.
 2. In an authorized maintainer terminal, run `npm login` and `npm whoami`.
 3. Run the release checks below and review the exact archive contents.
 4. Publish using `npm publish --access public` and complete npm's authentication
-   challenge. The name is currently unpublished, but availability must be
-   checked again at publication time.
+   challenge. Check the package and version before publishing.
 5. Verify the version with `npm view seobyagents version` and run
    `npx seobyagents@0.1.0 --help` from outside the checkout.
 6. Exercise `init` with an isolated home directory and disposable test account,
@@ -24,6 +28,22 @@ npm pack --dry-run
 
 The plugin build additionally needs Python 3. Paid calls and full OAuth login
 are intentionally outside the public discovery smoke check.
+
+## Claude directory source and ChatGPT upload
+
+Claude's developer portal accepts a GitHub source folder. Use
+`integrations/claude`, which contains its own manifest, OAuth connection,
+README, license and six skills. Run `npm run build:plugins` after editing a
+canonical skill: the build synchronizes the directory copies, and
+`check:release` rejects stale copies. Commit those files before portal validation.
+The connected GitHub account must have push access to the selected source.
+
+For ChatGPT, upload `dist/seobyagents-chatgpt-<version>.zip`. Both directory
+packages use `info@seobyagents.com` and exclude the backlink-buying workflow.
+The README documents that Google Search Console's production OAuth
+configuration is still pending. Remove that limitation only after a successful
+production connection test. Local package validation is not a completed
+directory submission or an authenticated integration test.
 
 The ChatGPT ZIP uses OpenAI's supported `.codex-plugin/plugin.json` and
 `.mcp.json` compatibility layout. Its documented OAuth extension is not
