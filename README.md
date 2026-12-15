@@ -155,7 +155,7 @@ Maintainers: see the [release guide](https://github.com/SeoByAgents/seobyagents/
 
 ## Privacy and support
 
-Privacy policy: https://seobyagents.com/privacy. Questions: support@seobyagents.com.
+Privacy policy: https://seobyagents.com/privacy. Questions: info@seobyagents.com.
 
 ## License
 
