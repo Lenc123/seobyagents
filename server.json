@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.seobyagents/seobyagents",
   "title": "SeoByAgents",
-  "description": "SEO tools for AI agents: Search Console, keyword data, AI visibility checks, listicles and backlinks.",
+  "description": "SEO for AI agents: Search Console, keywords, AI visibility, listicles and backlinks.",
   "version": "0.1.0",
   "websiteUrl": "https://seobyagents.com/docs",
   "repository": {
@@ -16,7 +16,7 @@
       "headers": [
         {
           "name": "Authorization",
-          "description": "Bearer and your SeoByAgents API key (sba_live_...). Make one with npx seobyagents init or on https://seobyagents.com",
+          "description": "Bearer and your SeoByAgents API key (sba_live_...). Get a key at https://seobyagents.com",
           "value": "Bearer {api_key}",
           "isRequired": true,
           "isSecret": true,
